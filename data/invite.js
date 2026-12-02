@@ -1,5 +1,6 @@
 // EDIT EVERYTHING HERE - no other file needs changes
 export const invite = {
+  music: true,
   groom: "Mohammad Rafay",
   bride: "Binta Azam",
   families: "Together with their families",
