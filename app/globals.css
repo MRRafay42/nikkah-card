@@ -1,0 +1,172 @@
+:root{--bg:#06241c;--bg2:#0b3a2d;--gold:#d9b765;--gold2:#f3e2a9;--ink:#f6efdc}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--serif),serif;color:var(--ink);background:radial-gradient(ellipse at top,var(--bg2),var(--bg) 70%) fixed;min-height:100vh;text-align:center;overflow-x:hidden}
+.script{font-family:var(--script),cursive;font-weight:400}
+.small{letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;color:var(--gold)}
+.gold,.names,h2.script{background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+section{position:relative;z-index:2;padding:0 1.25rem}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem}
+.arabic{font-size:1.5rem;color:var(--gold2)}
+.names{font-size:clamp(3.4rem,15vw,7rem);line-height:1.1;background-size:200% auto;animation:shine 6s linear infinite}
+.names span{font-size:.5em}
+.scroll{margin-top:2rem;color:var(--gold);animation:bob 1.8s ease-in-out infinite}
+.block{padding-top:4.5rem;padding-bottom:4.5rem;max-width:760px;margin:auto}
+blockquote{font-style:italic;font-size:1.15rem;line-height:1.9;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:2rem 0}
+cite{display:block;margin-top:1rem;font-size:.8rem;color:var(--gold);font-style:normal;letter-spacing:.15em}
+h2.script{font-size:2.6rem;margin-bottom:1.6rem}
+.count{display:flex;justify-content:center;gap:.8rem}
+.count div{width:72px;padding:.9rem 0;border:1px solid var(--gold);border-radius:14px;background:rgba(217,183,101,.07)}
+.count b{display:block;font-size:1.7rem;color:var(--gold2)}
+.count small{font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}
+.events{display:grid;gap:1.8rem}
+.card{position:relative;padding:2.2rem 1.5rem;border:1px solid var(--gold);border-radius:22px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.01));backdrop-filter:blur(6px);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.card::before{content:"";position:absolute;inset:8px;border:1px dashed rgba(217,183,101,.35);border-radius:16px;pointer-events:none}
+.icon{font-size:2.4rem}
+.card h3{font-size:1.5rem;color:var(--gold2);margin:.4rem 0 .8rem}
+.venue{font-size:1.2rem}.addr{opacity:.75;margin:.2rem 0 .8rem}.when{color:var(--gold)}
+.btns{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.4rem}
+.btns a,.btns button,.cta,.seal button{font:inherit;font-size:.85rem;color:var(--bg);background:linear-gradient(135deg,var(--gold),var(--gold2));border:0;border-radius:999px;padding:.7rem 1.3rem;cursor:pointer;text-decoration:none;display:inline-block;transition:transform .25s,box-shadow .25s}
+.btns a:hover,.btns button:hover,.cta:hover,.seal button:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(217,183,101,.35)}
+.foot{margin-top:2rem;line-height:2}
+.gate{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center}
+.door{position:absolute;top:0;bottom:0;width:50.5%;background:linear-gradient(160deg,#0b3a2d,#041a14);
+ background-image:radial-gradient(circle at 50% 50%,rgba(217,183,101,.18) 0 2px,transparent 3px),linear-gradient(160deg,#0b3a2d,#041a14);background-size:34px 34px,auto;border:2px solid var(--gold)}
+.door.left{left:0;border-right-width:1px}.door.right{right:0;border-left-width:1px}
+.seal{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:.9rem;padding:2.2rem 2rem;border-radius:50% 50% 24px 24px/40% 40% 24px 24px;background:rgba(6,36,28,.88);border:2px solid var(--gold);box-shadow:0 0 80px rgba(217,183,101,.3)}
+.seal .script{font-size:2.5rem;color:var(--gold2)}
+.crest{font-size:2.6rem;color:var(--gold);animation:pulse 2.4s ease-in-out infinite}
+.sparkles{position:fixed;inset:0;z-index:1;pointer-events:none}
+.sparkles span{position:absolute;bottom:-10px;border-radius:50%;background:var(--gold2);box-shadow:0 0 10px var(--gold);opacity:0;animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}10%{opacity:.9}100%{transform:translateY(-105vh) translateX(30px);opacity:0}}
+@keyframes shine{to{background-position:200% center}}
+@keyframes bob{50%{transform:translateY(8px)}}
+@keyframes pulse{50%{transform:scale(1.15);text-shadow:0 0 24px var(--gold)}}
+@media(min-width:720px){.events{grid-template-columns:1fr 1fr}.count div{width:90px}}
+
+
+.progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    z-index: 60;
+    transform-origin: 0 50%;
+    background: linear-gradient(90deg, var(--gold), var(--gold2))
+}
+
+.hero-in {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.1rem
+}
+
+.moon {
+    font-size: 3rem;
+    color: var(--gold);
+    filter: drop-shadow(0 0 18px rgba(217, 183, 101, .6))
+}
+
+.letter {
+    display: inline-block;
+    transform-origin: 50% 100%
+}
+
+.amp {
+    display: inline-block;
+    margin: 0 .15em;
+    font-size: .5em;
+    color: var(--gold2)
+}
+
+.names {
+    perspective: 600px
+}
+
+.ornament {
+    display: block;
+    width: min(300px, 80%);
+    margin: 0 auto
+}
+
+.dg {
+    display: block;
+    position: relative;
+    height: 2.2rem;
+    overflow: hidden
+}
+
+.count b {
+    position: relative
+}
+
+.petal {
+    position: absolute;
+    top: -30px;
+    border-radius: 80% 0 80% 0;
+    background: linear-gradient(135deg, #f3e2a9, #d9b765);
+    opacity: 0;
+    animation: fall linear infinite
+}
+
+@keyframes fall {
+    0% {
+        transform: translate(0, 0) rotate(0);
+        opacity: 0
+    }
+
+    8% {
+        opacity: .7
+    }
+
+    100% {
+        transform: translate(var(--drift), 110vh) rotate(540deg);
+        opacity: 0
+    }
+}
+
+.glow {
+    overflow: hidden
+}
+
+.glow::after {
+    content: "";
+    position: absolute;
+    inset: -60%;
+    z-index: -1;
+    background: conic-gradient(from 0deg, transparent 0 70%, rgba(243, 226, 169, .55) 85%, transparent 100%);
+    animation: spin 6s linear infinite
+}
+
+.glow {
+    background-clip: padding-box;
+    isolation: isolate
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg)
+    }
+}
+
+.musicbtn {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 60;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 1px solid var(--gold);
+    background: rgba(6, 36, 28, .85);
+    color: var(--gold2);
+    font-size: 1.2rem;
+    cursor: pointer;
+    backdrop-filter: blur(6px)
+}
+
+.card {
+    transform-style: preserve-3d
+}
