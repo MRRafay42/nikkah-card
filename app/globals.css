@@ -170,3 +170,39 @@ h2.script{font-size:2.6rem;margin-bottom:1.6rem}
 .card {
     transform-style: preserve-3d
 }
+
+.names {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .1em;
+    font-size: clamp(3rem, 13vw, 6rem);
+    line-height: 1.1;
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    color: inherit;
+    animation: none;
+    perspective: none
+}
+
+.name-word {
+    display: block;
+    padding: 0 .12em;
+    text-align: center;
+    background: linear-gradient(90deg, var(--gold), var(--gold2), var(--gold));
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shine 6s linear infinite;
+    will-change: transform, opacity;
+    backface-visibility: hidden
+}
+
+.amp {
+    display: block;
+    font-size: .45em;
+    color: var(--gold2);
+    margin: .05em 0
+}
